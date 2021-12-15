@@ -1,3 +1,5 @@
+Written in TypeScript.
+
 Invoke uses:
 - React Native
 - Expo Simulator
