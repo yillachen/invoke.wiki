@@ -1,4 +1,4 @@
-Written in TypeScript.
+Written in Javascript, converted to TypeScript.
 
 Invoke uses:
 - React Native
